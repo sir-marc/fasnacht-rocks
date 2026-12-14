@@ -126,7 +126,7 @@ const events = [
         priceDescription: "",
         partyUrl: "https://www.heuroepfel.com/party",
     },
-    {s
+    {
         id: "9",
         title: "Fantasienball",
         location: {
